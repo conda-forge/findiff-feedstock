@@ -1,5 +1,5 @@
 {% set name = "findiff" %}
-{% set version = "0.16.1" %}
+{% set version = "0.16.3" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: "https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz"
-  sha256: 0fa05d7c5f439d44f6fd54d7eba16def82254b01dc0a7161dd744170bfef1e25
+  sha256: 40e5f191d81469aa2d3a22d36b599c3076bdb8daab8d16ae6cb7e845501d9bc4
 
 build:
   number: 0
